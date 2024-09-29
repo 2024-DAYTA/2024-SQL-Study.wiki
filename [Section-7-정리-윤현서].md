@@ -28,7 +28,7 @@ except Exception as e:
     duckdb_con.rollback()
 ```
 
-기타 고금 문법 소개
+기타 고급 문법 소개
 ------------------
 - UNION, EXCEPT, INTERSECT
 - STRING_AGG
