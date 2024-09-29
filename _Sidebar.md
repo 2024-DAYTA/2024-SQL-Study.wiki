@@ -85,7 +85,7 @@
 
 - [Section 6 정리 하예영]
 
-- [Section 6 정리 윤현서]
+- [Section 6 정리 윤현서](https://github.com/2024-DAYTA/2024-SQL-Study/wiki/%5BSection-6-%EC%A0%95%EB%A6%AC-%EC%9C%A4%ED%98%84%EC%84%9C%5D)
 
 - [Section 6 정리 김혜림]
 
