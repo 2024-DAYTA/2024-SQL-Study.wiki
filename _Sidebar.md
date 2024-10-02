@@ -20,7 +20,7 @@
 <summary>🌱 Section 2: </summary>
 <div markdown="1">
 
-- [[Section 2 정리 하예영]|[Section-2-정리-하예영]]
+- [Section 2 정리 하예영](https://github.com/2024-DAYTA/2024-SQL-Study/wiki/%5BSection-2-%EC%A0%95%EB%A6%AC-%ED%95%98%EC%98%88%EC%98%81%5D)
 
 - [Section 2 정리 윤현서](https://github.com/2024-DAYTA/2024-SQL-Study/wiki/%5BSection-2-%EC%A0%95%EB%A6%AC-%EC%9C%A4%ED%98%84%EC%84%9C%5D)
 
@@ -35,7 +35,7 @@
 <summary>🌱 Section 3: </summary>
 <div markdown="1">
 
-- [Section 3 정리 하예영]
+- [Section 3 정리 하예영](https://github.com/2024-DAYTA/2024-SQL-Study/wiki/%5BSection-3-%EC%A0%95%EB%A6%AC-%ED%95%98%EC%98%88%EC%98%81%5D)
 
 - [Section 3 정리 윤현서](https://github.com/2024-DAYTA/2024-SQL-Study/wiki/%5BSection-3-%EC%A0%95%EB%A6%AC-%EC%9C%A4%ED%98%84%EC%84%9C%5D)
 
@@ -50,7 +50,7 @@
 <summary>🌱 Section 4: </summary>
 <div markdown="1">
 
-- [Section 4 정리 하예영]
+- [Section 4 정리 하예영](https://github.com/2024-DAYTA/2024-SQL-Study/wiki/%5BSection-4-%EC%A0%95%EB%A6%AC-%ED%95%98%EC%98%88%EC%98%81%5D)
 
 - [Section 4 정리 윤현서](https://github.com/2024-DAYTA/2024-SQL-Study/wiki/%5BSection-4-%EC%A0%95%EB%A6%AC-%EC%9C%A4%ED%98%84%EC%84%9C%5D)
 
@@ -65,7 +65,7 @@
 <summary>🌱 Section 5: </summary>
 <div markdown="1">
 
-- [Section 5 정리 하예영]
+- [Section 5 정리 하예영](https://github.com/2024-DAYTA/2024-SQL-Study/wiki/%5BSection-5-%EC%A0%95%EB%A6%AC-%ED%95%98%EC%98%88%EC%98%81%5D)
 
 - [Section 5 정리 윤현서](https://github.com/2024-DAYTA/2024-SQL-Study/wiki/%5BSection-5-%EC%A0%95%EB%A6%AC-%EC%9C%A4%ED%98%84%EC%84%9C%5D)
 
@@ -101,7 +101,7 @@
 <summary>🌱 Section 7: </summary>
 <div markdown="1">
 
-- [Section 7 정리 하예영]
+- [Section 7 정리 하예영](https://github.com/2024-DAYTA/2024-SQL-Study/wiki/%5BSection-7-%EC%A0%95%EB%A6%AC-%ED%95%98%EC%98%88%EC%98%81%5D)
 
 - [Section 7 정리 윤현서](https://github.com/2024-DAYTA/2024-SQL-Study/wiki/%5BSection-7-%EC%A0%95%EB%A6%AC-%EC%9C%A4%ED%98%84%EC%84%9C%5D)
 
